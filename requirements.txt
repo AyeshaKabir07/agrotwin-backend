@@ -1,10 +1,14 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 fastapi
 uvicorn
 python-multipart
 timm
-torch
+torch==2.11.0+cpu
 torchvision
 Pillow
-numpy
+numpy<2.0.0
 requests
-opencv-python
+opencv-python-headless
+joblib
+scikit-learn
+pandas
